@@ -1,0 +1,62 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+:root{--ink:#17233e;--muted:#6f7b92;--blue:#5574e8;--green:#22a88a;--line:#e8edf5}
+html,body,[class*="css"]{font-family:'DM Sans',sans-serif;color:var(--ink)}
+.stApp{background:#f5f7fc}
+.block-container{max-width:1420px;padding-top:1.15rem;padding-bottom:2.4rem}
+[data-testid="stSidebar"]{background:#fff;border-right:1px solid var(--line)}
+[data-testid="stSidebar"] .block-container{padding-top:1.5rem}
+.sb-brand{display:flex;align-items:center;gap:12px;padding:8px 2px 25px}
+.sb-logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#5574e8,#8a9cf5);display:grid;place-items:center;color:white;font-family:Manrope;font-size:22px;font-weight:800;box-shadow:0 8px 18px #5574e833}
+.sb-brand b{display:block;font-family:Manrope;font-size:17px;color:#17233e}
+.sb-brand small{display:block;font-size:9px;letter-spacing:1.5px;color:#8792a8;font-weight:700;margin-top:2px}
+.sb-side-label{font-size:10px;letter-spacing:1.6px;color:#9aa4b7;font-weight:800;margin:8px 0 12px}
+.sb-side-help{font-size:11px;color:#8a95a9;line-height:1.5;padding:8px 2px}
+.sb-sidebar-foot{font-size:10px;line-height:1.7;color:#a0a9b9;margin-top:28px}
+.sb-pill{display:inline-block;background:#edf7f4;color:#16866e;border-radius:20px;padding:6px 10px;font-size:10px;font-weight:700}
+.sb-topline{display:flex;justify-content:space-between;color:#98a3b7;font-size:9px;letter-spacing:1.8px;font-weight:800;margin:0 0 14px}
+.sb-hero{background:linear-gradient(112deg,#182b54 0%,#253f78 65%,#405a9c 100%);border-radius:24px;padding:32px 38px;color:white;display:flex;justify-content:space-between;align-items:center;min-height:220px;overflow:hidden;position:relative;margin-bottom:28px}
+.sb-hero h1{font-family:Manrope,sans-serif;color:white!important;font-size:clamp(28px,3vw,42px);font-weight:800;letter-spacing:-1.4px;margin:9px 0}
+.sb-hero p{color:#d7e0f5;max-width:610px;font-size:14px;line-height:1.7;margin:0}
+.sb-eyebrow{font-size:10px;letter-spacing:1.8px;color:#8290ad;font-weight:800}
+.sb-eyebrow.light{color:#aabcf2}
+.sb-hero-art{width:270px;height:170px;position:relative;flex-shrink:0;margin-right:22px}
+.sb-orbit{position:absolute;border:1px solid #ffffff35;border-radius:50%;transform:rotate(-22deg)}
+.orbit-one{width:235px;height:112px;left:18px;top:27px}.orbit-two{width:190px;height:145px;left:38px;top:10px;transform:rotate(45deg)}
+.sb-hero-center{position:absolute;left:112px;top:62px;width:54px;height:54px;border-radius:18px;background:#ffffff20;border:1px solid #ffffff55;display:grid;place-items:center;font-size:27px}
+.sb-float{position:absolute;background:#ffffff18;border:1px solid #ffffff40;color:#fff;border-radius:9px;padding:6px 10px;font-size:9px;letter-spacing:1px;font-weight:800}
+.f-one{top:15px;left:10px}.f-two{right:0;top:70px}.f-three{bottom:5px;left:78px}
+.sb-section{margin:20px 0 14px}
+.sb-section h2{font-family:Manrope;font-size:23px;letter-spacing:-.6px;margin:4px 0;color:#1b2946}
+.sb-section p{font-size:12px;color:#8490a5;margin:0}
+.sb-metric{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px 18px;min-height:125px;box-shadow:0 5px 20px #20345a07}
+.sb-metric-top{display:flex;justify-content:space-between;align-items:center;color:#77839a;font-size:11px;font-weight:700}
+.sb-metric-top span:first-child{font-size:18px;color:#5574e8}
+.sb-metric-value{font-family:Manrope;font-size:29px;font-weight:800;color:#1c2a48;margin:12px 0 3px}
+.sb-metric-value small{font-size:13px;color:#a0aabd;font-weight:600}
+.sb-metric-detail{font-size:10px;color:#9aa4b6}
+.sb-career-card{background:linear-gradient(135deg,#eef2ff,#f5f7ff);border:1px solid #e4e9ff;border-radius:18px;padding:18px;margin-bottom:18px}
+.sb-career-icon{font-size:23px;color:#5574e8}.sb-career-name{font-family:Manrope;font-size:20px;font-weight:800;color:#23345c;margin:7px 0}
+.sb-career-card p{font-size:11px;color:#76839e;line-height:1.6}
+.sb-gap-row{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #edf0f6;font-size:11px;color:#52617b}
+.sb-gap-row b{color:#273654;white-space:nowrap}.sb-gap-row em{font-style:normal;color:#1c9b7e}
+.sb-step-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;min-height:130px}
+.sb-step-card span{font-size:10px;color:#5574e8;font-weight:800;letter-spacing:1px}.sb-step-card h4{font-family:Manrope;margin:10px 0 5px;font-size:15px;color:#1d2b49}.sb-step-card p{font-size:11px;color:#8994a8;line-height:1.6}
+.sb-hint{background:#eef3ff;border:1px solid #e0e8ff;color:#52658f;padding:12px 15px;border-radius:12px;font-size:11px;margin:10px 0 18px}
+.sb-insight{padding:17px;border-radius:14px;border:1px solid var(--line);min-height:105px;font-size:12px}
+.sb-insight p{color:#6e7b92;line-height:1.6;margin:8px 0 0}.sb-insight.good{background:#eff9f6;border-color:#d9f0e8}.sb-insight.focus{background:#fff8ed;border-color:#f7ead2}
+.sb-project{background:linear-gradient(110deg,#203762,#334e88);border-radius:18px;padding:23px 26px;color:#fff;margin:12px 0 22px}
+.sb-project h3{color:white!important;font-family:Manrope;margin:8px 0}.sb-project p{color:#d7e0f2;font-size:13px;line-height:1.6;margin:0}
+.sb-week{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:10px 0}
+.sb-week-label{min-width:78px;color:#5574e8;font-size:10px;font-weight:800;letter-spacing:1px;padding-top:2px}
+.sb-week b{font-family:Manrope;color:#253553}.sb-week p{font-size:11px;color:#8490a5;line-height:1.6;margin:5px 0 0}
+.sb-footer{border-top:1px solid var(--line);margin-top:36px;padding:17px 0;color:#7f8ba0;font-size:10px;font-weight:800;letter-spacing:1.4px}
+.sb-footer span{float:right;font-weight:500;letter-spacing:0;color:#a0a9b8}
+h1,h2,h3,h4{font-family:Manrope}
+[data-testid="stMetric"]{background:white;border:1px solid var(--line);border-radius:15px}
+.stButton>button,.stDownloadButton>button{border-radius:10px;font-weight:700;min-height:2.7rem}
+.stButton>button[kind="primary"],.stDownloadButton>button[kind="primary"]{background:#5574e8;border-color:#5574e8}
+[data-testid="stTabs"] button{font-weight:700}
+[data-testid="stExpander"]{background:#fff;border:1px solid var(--line);border-radius:12px}
+hr{border-color:var(--line)}
+@media(max-width:800px){.sb-hero{padding:25px;min-height:180px}.sb-hero-art{display:none}.sb-topline span:last-child{display:none}.sb-footer span{float:none;display:block;margin-top:5px}}
